@@ -12,8 +12,8 @@
 </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lasersko Čiščenje- ŽAREX</title>
-  <meta name="description" content="ŽareX - Strokovno lasersko čiščenje kovin in površin po vsej Sloveniji. Brez kemikalij, hitro, učinkovito in okolju prijazno.">
+  <title>Lasersko čiščenje, obnova in zaščita po Sloveniji | ŽAREX</title>
+  <meta name="description" content="ŽAREX izvaja lasersko čiščenje kovin, lesa, kamna in industrijskih površin po Sloveniji. Obnova in ustrezna zaščita po meri projekta.">
   <meta name="keywords" content="lasersko čiščenje, lasersko odstranjevanje rje,lasersko čiščenje kovin, lasersko čiščenje podvozja ŽareX, Slovenija">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700;800&display=swap">
@@ -81,7 +81,7 @@ body{
   font-weight:800;
   letter-spacing:1px;
 }
-    .hero h3{
+    .hero h1.homepage-h1{
   margin-bottom:25px;
   font-weight:500;
   font-size:1.7em;
@@ -182,7 +182,7 @@ body{
   .hero{height:85vh; padding:10px;}
   .hero-content{padding:28px; border-radius:15px;}
   .hero h1{font-size:2.2em;}
-  .hero h3{font-size:1.2em;}
+  .hero h1.homepage-h1{font-size:1.2em;}
   .hero p{font-size:1.05em;}
 
       header{padding:10px 20px;}
@@ -1900,7 +1900,7 @@ header::after{
   width:min(980px, calc(100% - 24px)) !important;
   padding:48px 42px 38px !important;
 }
-.hero-content h3{
+.hero-content h1.homepage-h1{
   font-size:clamp(1.35rem, 3vw, 2.25rem) !important;
   line-height:1.18 !important;
   margin-bottom:18px !important;
@@ -2414,6 +2414,52 @@ header::after{
 }
 </style>
 
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.zarex.si/#zarex",
+      "name": "ŽAREX",
+      "legalName": "ŽAREX, Žarko Vukotić s.p.",
+      "url": "https://www.zarex.si/",
+      "logo": "https://www.zarex.si/logo.png",
+      "telephone": "+38670808884",
+      "email": "zarexlaser@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kotnikova ulica 5",
+        "postalCode": "1000",
+        "addressLocality": "Ljubljana",
+        "addressCountry": "SI"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Slovenija"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61576688676907",
+        "https://www.instagram.com/vukoticzarko/",
+        "https://www.tiktok.com/@zarexlaser"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zarex.si/#website",
+      "url": "https://www.zarex.si/",
+      "name": "ŽAREX",
+      "publisher": {
+        "@id": "https://www.zarex.si/#zarex"
+      },
+      "inLanguage": "sl"
+    }
+  ]
+}
+</script>
+
+<link rel="canonical" href="https://www.zarex.si/">
 </head>
 
 <body>
@@ -2426,7 +2472,7 @@ header::after{
   <a href="#ponudba">Ponudba</a>
   <a href="#projekti">Projekti</a>
   <a href="#reviews">Mnenja</a>
-  <a href="#cenik">Galerija</a>
+  <a href="GALERIJA.html">Galerija</a>
   <a href="#cenik">Cenik</a>
   <a href="lasersko-ciscenje.html">Lasersko čiščenje</a><a href="#kontakt">Kontakt</a>
   <a href="ponudba.html" class="cta-btn">Dobi ponudbo</a>
@@ -2440,7 +2486,7 @@ header::after{
   <a href="#ponudba" onclick="toggleMenu()">Ponudba</a>
   <a href="#projekti" onclick="toggleMenu()">Projekti</a>
   <a href="#reviews" onclick="toggleMenu()">Mnenja</a>
-  <a href="galerija.html" onclick="toggleMenu()">Galerija</a>
+  <a href="GALERIJA.html" onclick="toggleMenu()">Galerija</a>
   <a href="#cenik" onclick="toggleMenu()">Cenik</a>
   <a href="lasersko-ciscenje.html">Lasersko čiščenje</a><a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
   <a href="ponudba.html" class="cta-mobile">Dobi ponudbo</a>
@@ -2450,8 +2496,8 @@ header::after{
   <section class="hero" id="hero">
     <video autoplay loop muted playsinline class="hero-video"><source src="video.mp4" type="video/mp4"></video>
     <div class="hero-content">
-      <h3><span class="desktop-heading">LASERSKO ČIŠČENJE POVRŠIN • PREMAZI • ZAŠČITA • BARVANJE</span><span class="mobile-only mobile-heading">LASERSKO ČIŠČENJE<span class="mobile-subheading">OBNOVA • ZAŠČITA • BARVANJE</span></span></h3>
-      <p>Z Žarex dobite vse na enem mestu – odstranjevanje rje in nečistoč, zaščitne premaze ter barvanje po potrebi za popoln končni rezultat.</p>
+      <h1 class="homepage-h1"><span class="desktop-heading">LASERSKO ČIŠČENJE POVRŠIN • PREMAZI • ZAŠČITA • BARVANJE</span><span class="mobile-only mobile-heading">LASERSKO ČIŠČENJE<span class="mobile-subheading">OBNOVA • ZAŠČITA • BARVANJE</span></span></h1>
+      <p>ŽAREX izvaja lasersko čiščenje, obnovo in zaščito kovin, lesa in kamna. Postopek in po potrebi nadaljnjo zaščito prilagodimo vašemu projektu.</p>
       <a href="ponudba.html" class="hero-btn">DOBI PONUDBO</a>
       <div class="mobile-only mobile-intro-line"><a href="#delujemo">Mobilno po Sloveniji ›</a><a href="#projekti">7 referenčnih projektov ›</a></div>
 
@@ -2499,16 +2545,16 @@ header::after{
 
 
 <section class="reference-projects" id="projekti">
-  <h2>REFERENČNI PROJEKTI</h2>
-  <p class="reference-subtitle">Izbrani projekti, kjer se vidi rezultat v praksi.</p>
+  <span class="ref-mobile-kicker">REFERENČNI PROJEKTI IN PARTNERSTVA</span><h2><span class="ref-desktop-title">REFERENČNI PROJEKTI</span><span class="ref-mobile-title">ZAUPAJO NAM</span></h2>
+  <p class="reference-subtitle"><span class="ref-desktop-subtitle">Izbrani projekti, kjer se vidi rezultat v praksi.</span><span class="ref-mobile-subtitle">Izbrana sodelovanja in konkretni rezultati v industriji, transportu, avtomobilizmu in kulturni dediščini.</span></p>
 
   <div class="reference-grid">
-    <a class="reference-card is-featured" href="reference/dvig-vrhnika.html" aria-label="Preberi referenco DVIG d.o.o. Vrhnika">
+    <a class="reference-card is-featured" href="dvig-vrhnika.html" aria-label="Preberi referenco DVIG d.o.o. Vrhnika">
       <img class="reference-card-bg" src="slikicadvig.jpg" alt="Lasersko čiščenje HIAB dvigala DVIG d.o.o. Vrhnika">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/dvig.svg" alt="DVIG d.o.o. Vrhnika" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/dvig.svg" alt="DVIG d.o.o. Vrhnika" loading="eager" decoding="async"></span>
         <h3>DVIG d.o.o. Vrhnika</h3>
-        <p>Lasersko čiščenje dvigala in priprava kovinske konstrukcije za nadaljnjo zaščito.</p>
+        <p>Lasersko čiščenje dvigala in priprava kovinske konstrukcije za nadaljnjo zaščito.</p><span class="ref-mobile-caption">Čiščenje HIAB dvigala</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2516,9 +2562,9 @@ header::after{
     <a class="reference-card" href="summit-avto.html" aria-label="Preberi referenco Summit Avto">
       <img class="reference-card-bg" src="summitmain.jpg" alt="Referenčni projekt Summit Avto">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/summit-avto.svg" alt="Summit Avto" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/summit-avto.svg" alt="Summit Avto" loading="eager" decoding="async"></span>
         <h3>Summit Avto</h3>
-        <p>Projekt laserskega čiščenja in priprave površine v avtomobilskem segmentu.</p>
+        <p>Projekt laserskega čiščenja in priprave površine v avtomobilskem segmentu.</p><span class="ref-mobile-caption">Priprava in zaščita podvozja</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2526,9 +2572,9 @@ header::after{
     <a class="reference-card" href="rabimavto.html" aria-label="Preberi referenco Rabimavto">
       <img class="reference-card-bg" src="rabimavtobogataj.jpg" alt="Referenčni projekt Rabimavto">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/rabimavto.svg" alt="Rabimavto.si" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/rabimavto.svg" alt="Rabimavto.si" loading="eager" decoding="async"></span>
         <h3>Rabimavto.si</h3>
-        <p>Lasersko čiščenje in zaščita vozil z jasnim prikazom stanja pred in po izvedbi.</p>
+        <p>Lasersko čiščenje in zaščita vozil z jasnim prikazom stanja pred in po izvedbi.</p><span class="ref-mobile-caption">Čiščenje in zaščita vozil</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2536,9 +2582,9 @@ header::after{
     <a class="reference-card" href="tovar-cerkvena-ograja.html" aria-label="Preberi referenco TOVAR">
       <img class="reference-card-bg" src="tovar1.jpg" alt="Lasersko čiščenje cerkvene kovane ograje">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/tovar.svg" alt="TOVAR" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/tovar.svg" alt="TOVAR" loading="eager" decoding="async"></span>
         <h3>TOVAR</h3>
-        <p>Lasersko čiščenje kovane ograje in priprava detajlov za zaščitni premaz.</p>
+        <p>Lasersko čiščenje kovane ograje in priprava detajlov za zaščitni premaz.</p><span class="ref-mobile-caption">Obnova kovane ograje</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2546,9 +2592,9 @@ header::after{
     <a class="reference-card" href="vostok-koper.html" aria-label="Preberi referenco VOSTOK d.o.o. Koper">
       <img class="reference-card-bg" src="prikolica.jpg" alt="Lasersko čiščenje in zaščita 3-osne kontejnerske prikolice VOSTOK Koper">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/vostok.svg" alt="VOSTOK d.o.o. Koper" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/vostok.svg" alt="VOSTOK d.o.o. Koper" loading="eager" decoding="async"></span>
         <h3>VOSTOK d.o.o. Koper</h3>
-        <p>Lasersko čiščenje, epoxy zaščita in 2K barvanje 3-osne kontejnerske prikolice.</p>
+        <p>Lasersko čiščenje, epoxy zaščita in 2K barvanje 3-osne kontejnerske prikolice.</p><span class="ref-mobile-caption">Čiščenje in zaščita prikolice</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2556,9 +2602,9 @@ header::after{
     <a class="reference-card" href="vetis-brodski-motor.html" aria-label="Preberi referenco VETIS">
       <img class="reference-card-bg" src="vetis-motor.jpg" alt="Lasersko čiščenje brodskega motorja VETIS">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/vetis.svg" alt="VETIS" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/vetis.svg" alt="VETIS" loading="eager" decoding="async"></span>
         <h3>VETIS</h3>
-        <p>Lasersko čiščenje brodskega motorja in zahtevnejših kovinskih površin.</p>
+        <p>Lasersko čiščenje brodskega motorja in zahtevnejših kovinskih površin.</p><span class="ref-mobile-caption">Čiščenje brodskega motorja</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2566,9 +2612,9 @@ header::after{
     <a class="reference-card" href="avtomotiv-motorja.html" aria-label="Preberi referenco AVTOMOTIV">
       <img class="reference-card-bg" src="avtomotiv2.JPG" alt="Lasersko čiščenje motornih delov AVTOMOTIV">
       <div class="reference-card-content">
-        <img class="reference-card-logo" src="logos/avtomotiv.svg" alt="AVTOMOTIV" loading="eager" decoding="async">
+        <span class="reference-logo-frame"><img class="reference-card-logo" src="logos/avtomotiv.svg" alt="AVTOMOTIV" loading="eager" decoding="async"></span>
         <h3>AVTOMOTIV</h3>
-        <p>Čiščenje motornih delov in priprava kovinskih površin brez agresivnih postopkov.</p>
+        <p>Čiščenje motornih delov in priprava kovinskih površin brez agresivnih postopkov.</p><span class="ref-mobile-caption">Čiščenje motornih blokov</span><span class="ref-card-open">Preberi referenco</span>
       </div>
       <span class="reference-hover-label">PREBERI REFERENCO</span>
     </a>
@@ -2832,10 +2878,10 @@ function showProject(index){
  .hero-video{object-fit:cover!important;opacity:.72}
  .hero-content{width:100%!important;max-width:none!important;margin:0!important;padding:23px 18px 19px!important;text-align:left!important;border-radius:18px!important;min-height:0!important;background:linear-gradient(145deg,rgba(8,19,32,.90),rgba(12,31,50,.79))!important}
  .hero-content::after,.hero-content::before{animation:none!important;opacity:.2!important}
- .hero-content h3{font-size:1.76rem!important;line-height:1.14!important;margin:0 0 11px!important;letter-spacing:.25px!important;text-wrap:pretty}
- .hero-content h3 .desktop-heading{display:none!important}
- .hero-content h3 .mobile-heading{display:block!important}
- .hero-content h3 .mobile-subheading{display:block;font-size:.81rem;font-weight:650;letter-spacing:.7px;color:#a8d7ff;margin-top:8px}
+ .hero-content h1.homepage-h1{font-size:1.76rem!important;line-height:1.14!important;margin:0 0 11px!important;letter-spacing:.25px!important;text-wrap:pretty}
+ .hero-content h1.homepage-h1 .desktop-heading{display:none!important}
+ .hero-content h1.homepage-h1 .mobile-heading{display:block!important}
+ .hero-content h1.homepage-h1 .mobile-subheading{display:block;font-size:.81rem;font-weight:650;letter-spacing:.7px;color:#a8d7ff;margin-top:8px}
  .hero-content p{font-size:.98rem!important;line-height:1.52!important;margin:0 0 14px!important;text-align:left!important}
  .hero-content .hero-btn{display:flex!important;justify-content:center;align-items:center;min-height:46px;padding:12px 16px!important;width:100%!important;margin:0!important;font-size:1rem!important}
  .hero-trust{display:none!important}
@@ -2902,7 +2948,7 @@ function showProject(index){
  .zarex-cta{left:0!important;right:0!important;bottom:0!important;gap:8px!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom))!important;background:rgba(7,17,31,.96)!important;backdrop-filter:blur(8px);border-top:1px solid rgba(160,205,255,.24);box-shadow:0 -4px 18px rgba(0,0,0,.28)}
  .zarex-cta a{padding:10px 8px!important;font-size:.92rem!important;line-height:1.25!important;min-height:43px!important;border-radius:9px!important;display:flex!important;justify-content:center;align-items:center;box-shadow:none!important}
 }
-@media(max-width:350px){.hero-content h3{font-size:1.56rem!important}.services-wide .sv-btn{font-size:.9rem!important}.reference-card-content{column-gap:8px!important;grid-template-columns:60px minmax(0,1fr) 10px!important}.reference-card-logo{width:60px!important}.location-content h2{font-size:1.35rem!important}}
+@media(max-width:350px){.hero-content h1.homepage-h1{font-size:1.56rem!important}.services-wide .sv-btn{font-size:.9rem!important}.reference-card-content{column-gap:8px!important;grid-template-columns:60px minmax(0,1fr) 10px!important}.reference-card-logo{width:60px!important}.location-content h2{font-size:1.35rem!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* Mobile only: put the quick price/gallery links directly under the service menu. */
 @media (max-width:760px){
@@ -2912,6 +2958,44 @@ function showProject(index){
  .services{padding-top:15px!important;padding-bottom:7px!important}.cenik-section{padding:9px 12px 13px!important}
 }
 @media (max-width:760px){.services,.cenik-section{margin:0!important}.contact-content>a{display:block!important;overflow-wrap:anywhere}.reference-card:nth-child(2) .reference-card-logo{filter:brightness(1.7)}}
+</style><style id="zarex-premium-references">/* Mobile-only reference showcase: existing project photos, logos, and working project destinations. */
+.ref-mobile-kicker,.ref-mobile-title,.ref-mobile-subtitle,.ref-mobile-caption,.ref-card-open{display:none!important}.reference-logo-frame{display:contents}
+@media (max-width:760px){
+ #projekti.reference-projects{order:15!important;padding:21px 12px 19px!important;margin:0!important;background:radial-gradient(ellipse at 50% 0,rgba(0,149,255,.25),transparent 40%),linear-gradient(180deg,#0d2744,#07111f)!important;border-bottom:1px solid rgba(89,185,255,.27);border-top:1px solid rgba(89,185,255,.27);box-shadow:inset 0 1px 0 rgba(150,217,255,.15)}
+ #projekti.reference-projects::before{background:linear-gradient(140deg,rgba(255,255,255,.055),transparent 38%);opacity:.7}
+ #projekti .ref-mobile-kicker{display:block!important;letter-spacing:1.6px;font-size:.69rem;color:#91cbff;font-weight:750;margin:0 0 7px;text-align:center}
+ #projekti .ref-desktop-title,#projekti .ref-desktop-subtitle{display:none!important}
+ #projekti .ref-mobile-title{display:block!important}
+ #projekti.reference-projects h2{font-size:clamp(1.7rem,6.65vw,2.1rem)!important;margin:0!important;line-height:1.14!important;text-align:center!important;letter-spacing:.7px!important;text-shadow:0 0 18px rgba(0,149,255,.31)}
+ #projekti.reference-projects h2::after{content:'';display:block;width:60px;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,#67c4ff,transparent)}
+ #projekti .reference-subtitle{margin:10px auto 17px!important;color:#d4e4f4!important;font-size:.88rem!important;line-height:1.45!important;text-align:center!important;max-width:340px}
+ #projekti .ref-mobile-subtitle{display:inline!important}
+ #projekti .reference-grid{background:transparent!important;border:0!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;border-radius:0!important;overflow:visible!important}
+ #projekti .reference-card,#projekti .reference-card.is-featured{background:linear-gradient(145deg,#172e4a,#0c1a2e)!important;display:flex!important;flex-direction:column!important;min-height:0!important;max-width:none!important;width:100%!important;border-radius:13px!important;border:1px solid rgba(140,193,245,.29)!important;overflow:hidden!important;box-shadow:0 8px 20px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.07)!important;transform:none!important;align-items:stretch!important;justify-content:flex-start!important;isolation:isolate}
+ #projekti .reference-card::before,#projekti .reference-card::after{display:none!important}
+ #projekti .reference-card-bg{display:block!important;position:relative!important;inset:auto!important;width:100%!important;height:97px!important;object-fit:cover!important;object-position:center!important;transform:none!important;filter:brightness(.93);border-bottom:1px solid rgba(140,193,245,.20);flex-shrink:0}
+ #projekti .reference-card-content{display:flex!important;flex-direction:column!important;text-align:left!important;align-items:flex-start!important;justify-content:flex-start!important;min-height:0!important;padding:0 10px 12px!important;gap:5px!important;flex:1;z-index:2;position:relative!important}
+ #projekti .reference-card-content::after{display:none!important}
+ #projekti .reference-logo-frame{position:relative;display:flex!important;width:100%;height:64px;min-height:64px;align-items:center;justify-content:center;overflow:hidden;border:1px solid rgba(185,221,255,.28);background:#f3f6f9;border-radius:9px;box-shadow:0 5px 16px rgba(0,0,0,.33);margin:-12px 0 5px;flex-shrink:0;isolation:isolate}
+ #projekti .reference-card-logo{display:block!important;position:relative!important;width:100%!important;height:58px!important;max-width:none!important;max-height:none!important;margin:0!important;padding:4px 8px!important;border-radius:0!important;background:transparent!important;object-fit:contain!important;box-shadow:none!important;filter:none!important;transform:scale(1.17)!important;flex-shrink:0}
+ #projekti .reference-card:nth-child(2) .reference-logo-frame,#projekti .reference-card:nth-child(3) .reference-logo-frame,#projekti .reference-card:nth-child(7) .reference-logo-frame{background:linear-gradient(140deg,#1d344e,#0b172b)}
+ #projekti .reference-card:nth-child(2) .reference-card-logo{transform:scale(2.65)!important;filter:brightness(1.6)!important}
+ #projekti .reference-card:nth-child(3) .reference-card-logo{transform:scale(1.5)!important}
+ #projekti .reference-card:nth-child(5) .reference-card-logo,#projekti .reference-card:nth-child(6) .reference-card-logo{transform:scale(1.4)!important}
+ #projekti .reference-card:nth-child(7) .reference-card-logo{transform:scale(1.6)!important;filter:brightness(1.4)!important}
+ #projekti .reference-card h3{display:block!important;font-size:.98rem!important;line-height:1.28!important;letter-spacing:.05px!important;font-weight:750!important;text-shadow:none!important;margin:0!important;word-break:normal;overflow-wrap:normal;min-height:0!important;align-self:stretch!important}
+ #projekti .reference-card p{display:none!important}
+ #projekti .ref-mobile-caption{display:block!important;font-size:.76rem;line-height:1.4;color:#c5d9ec;font-weight:500;min-height:2.1em;align-self:stretch}
+ #projekti .ref-card-open{display:inline-flex!important;gap:6px;align-items:center;font-size:.72rem;line-height:1.25;color:#8cd2ff;text-transform:uppercase;letter-spacing:.35px;font-weight:750;margin-top:auto;padding-top:5px;align-self:stretch}
+ #projekti .ref-card-open::after{content:'›';font-size:1.15rem;line-height:1;font-weight:700;margin-left:auto}
+ #projekti .reference-card:nth-child(1){order:0}#projekti .reference-card:nth-child(5){order:1}#projekti .reference-card:nth-child(6){order:2}#projekti .reference-card:nth-child(7){order:3}#projekti .reference-card:nth-child(2){order:4}#projekti .reference-card:nth-child(3){order:5}#projekti .reference-card:nth-child(4){order:6;grid-column:1/-1!important;display:grid!important;grid-template-columns:40% minmax(0,1fr)!important;align-items:stretch!important}
+ #projekti .reference-card:nth-child(4) .reference-card-bg{height:100%!important;min-height:145px!important;object-fit:cover!important;border-bottom:none;border-right:1px solid rgba(140,193,245,.20)}
+ #projekti .reference-card:nth-child(4) .reference-card-content{padding:10px 13px!important;justify-content:center!important}
+ #projekti .reference-card:nth-child(4) .reference-logo-frame{height:53px;min-height:53px;margin:0 0 5px}
+ #projekti .reference-card:nth-child(4) .reference-card-logo{height:48px!important;transform:scale(1.12)!important}
+ #projekti .reference-card:focus-visible{outline:2px solid #6cc5ff;outline-offset:3px}
+}
+@media(max-width:350px){#projekti .reference-grid{gap:9px!important}#projekti .reference-card-content{padding:0 8px 10px!important}#projekti .reference-logo-frame{height:55px;min-height:55px}#projekti .reference-card-logo{height:50px!important}#projekti .reference-card h3{font-size:.91rem!important}#projekti .ref-mobile-caption{font-size:.72rem}#projekti .reference-card-bg{height:85px!important}}
 </style></body>
 </html>
 
