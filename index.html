@@ -2507,6 +2507,24 @@ header::after{
 </div>
   </header>
 
+  <!-- ŽAREX: novoletna akcija 1.–3. januar 2027 -->
+  <style>
+    #zarex-newyear-promo[hidden]{display:none!important}
+    #zarex-newyear-promo{max-width:1320px;margin:12px auto 8px;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;border:1px solid #e6bf73;background:linear-gradient(120deg,#0b203b,#19385a);border-radius:16px;box-shadow:0 6px 20px #0005;color:#fff}
+    #zarex-newyear-promo strong{font-size:clamp(1.05rem,2.4vw,1.42rem);display:block;color:#ffdd8f;line-height:1.28}
+    #zarex-newyear-promo small{display:block;color:#e5efff;font-size:.92rem}
+    #zarex-newyear-promo a{flex-shrink:0;display:inline-block;background:#ffdd8f;color:#14243b!important;border-radius:10px;padding:10px 18px;font-weight:800;text-decoration:none;text-align:center}
+    @media(max-width:600px){#zarex-newyear-promo{margin:8px 10px 4px;padding:12px;gap:8px;flex-direction:column;text-align:center}#zarex-newyear-promo a{width:100%;padding:9px 10px}}
+  </style>
+  <section id="zarex-newyear-promo" aria-label="Novoletno darilo ŽAREX" hidden>
+    <div><small>NOVOLETNO DARILO • SAMO 1.–3. JANUARJA</small><strong>Voskanje obeh pragov brez dodatnega plačila</strong><small>Brez pogoja nakupa. Prevzemite svoj kupon.</small></div>
+    <a href="novoletni-kupon.html">PREVZEMI KUPON →</a>
+  </section>
+  <script>
+  (()=>{const el=document.getElementById('zarex-newyear-promo'),start=Date.parse('2027-01-01T00:00:00+01:00'),end=Date.parse('2027-01-04T00:00:00+01:00');const refresh=()=>{const now=Date.now();el.hidden=!(now>=start&&now<end)};refresh();setInterval(refresh,1000);document.addEventListener('visibilitychange',refresh)})();
+  </script>
+  <!-- /ŽAREX: novoletna akcija -->
+
   <section class="hero" id="hero">
     <video autoplay loop muted playsinline class="hero-video"><source src="video.mp4" type="video/mp4"></video>
     <div class="hero-content">
@@ -3077,6 +3095,9 @@ function showProject(index){
 })();
 </script>
 <!-- ZAREX-HOLIDAY-2026: END -->
+
+<!-- ŽAREX: 1.–3. januar 2027 -->
+<script src="js/novoletni-kupon-popup.js" defer></script>
 </body>
 </html>
 
